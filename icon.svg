@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D9488" />
+      <stop offset="100%" stop-color="#0F766E" />
+    </linearGradient>
+    <linearGradient id="liq" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5EEAD4" />
+      <stop offset="100%" stop-color="#14B8A6" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+  <g transform="translate(0, 10)">
+    <!-- Flask Neck -->
+    <rect x="212" y="96" width="88" height="24" rx="12" fill="#CCFBF1" />
+    <path d="M224 120 L224 204 L132 356 C118 380 135 408 162 408 L350 408 C377 408 394 380 380 356 L288 204 L288 120 Z" fill="#FFFFFF" stroke="#CCFBF1" stroke-width="10" stroke-linejoin="round" />
+    <!-- Teal Liquid -->
+    <path d="M168 310 L146 348 C136 365 148 386 168 386 L344 386 C364 386 376 365 366 348 L344 310 Q296 326 256 310 Q216 294 168 310 Z" fill="url(#liq)" />
+    <!-- Cute Eyes & Smile -->
+    <circle cx="222" cy="272" r="11" fill="#0F2A2A" />
+    <circle cx="290" cy="272" r="11" fill="#0F2A2A" />
+    <circle cx="226" cy="268" r="4" fill="#FFFFFF" />
+    <circle cx="294" cy="268" r="4" fill="#FFFFFF" />
+    <path d="M242 290 Q256 304 270 290" fill="none" stroke="#0F2A2A" stroke-width="7" stroke-linecap="round" />
+    <!-- Bubbles -->
+    <circle cx="206" cy="348" r="10" fill="#CCFBF1" opacity="0.85" />
+    <circle cx="292" cy="356" r="13" fill="#CCFBF1" opacity="0.85" />
+    <circle cx="252" cy="336" r="7" fill="#FFFFFF" opacity="0.9" />
+  </g>
+</svg>
