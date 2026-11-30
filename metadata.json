@@ -1,0 +1,6 @@
+{
+  "name": "ChemTeal Lab",
+  "description": "Offline-ready interactive chemistry solver game, full derivation formula calculator, daily lab puzzles, and virtual titration studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
